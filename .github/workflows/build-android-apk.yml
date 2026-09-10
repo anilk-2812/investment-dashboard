@@ -1,0 +1,39 @@
+name: Build Tiny Taps Fun Pad APK
+
+on:
+  push:
+    branches:
+      - claude/android-toddler-game-dwm7lc
+    paths:
+      - 'android-toddler-game/**'
+      - '.github/workflows/build-android-apk.yml'
+  workflow_dispatch: {}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: android-toddler-game
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: tiny-taps-fun-pad-debug-apk
+          path: android-toddler-game/app/build/outputs/apk/debug/*.apk
