@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sunshine_yellow">#FFC947</color>
+    <color name="sky_blue">#4FC3F7</color>
+    <color name="bubblegum_pink">#FF6FA5</color>
+    <color name="grass_green">#7ED957</color>
+    <color name="grape_purple">#B084F5</color>
+    <color name="cream_bg">#FFF8EC</color>
+    <color name="charcoal_text">#3A3A3A</color>
+</resources>

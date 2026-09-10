@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tiny Taps Fun Pad</string>
+
+    <string name="home_title">Tiny Taps Fun Pad</string>
+    <string name="game_shapes">Shapes &amp; Colors</string>
+    <string name="game_sounds">Animal Sounds</string>
+    <string name="game_tracing">Trace It!</string>
+    <string name="game_puzzle">Sort It!</string>
+
+    <string name="back">Back</string>
+    <string name="great_job">Great job!</string>
+    <string name="try_again">Try again!</string>
+    <string name="play_again">Play again</string>
+    <string name="next_letter">Next →</string>
+    <string name="clear">Clear</string>
+
+    <string name="parental_gate_title">Parents only</string>
+    <string name="parental_gate_body">Please solve this to continue: what is %1$d + %2$d?</string>
+    <string name="parental_gate_wrong">That is not quite right. This area is for grown-ups.</string>
+    <string name="parental_gate_cancel">Cancel</string>
+    <string name="parental_gate_confirm">Continue</string>
+</resources>
